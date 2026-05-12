@@ -1,0 +1,51 @@
+# ===== Environment & Secrets =====
+.env
+.env.local
+.env.*.local
+
+# ===== Virtual Environments =====
+venv/
+venvT/
+.venv/
+env/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== macOS =====
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ===== Weights & Biases =====
+wandb/
+
+# ===== Results & Logs (regenerable) =====
+tree_attack/simulation_results/
+tree_attack/tap_results/
+tree_attack/test_results/
+ascii_attack/artprompt_results/
+ascii_attack/result/
+hybrid_framework/hybrid_results/
+hybrid_results/
+analysis/
+
+# ===== Generated images =====
+*.png
